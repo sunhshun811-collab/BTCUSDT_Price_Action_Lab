@@ -1,9 +1,9 @@
 {
   "version": 10,
-  "revision": "20261129T115208Z",
+  "revision": "20261130T133037Z",
   "symbol": "BTCUSDT",
   "market": "Binance USD-M Perpetual",
-  "generated_at_utc": "2026-11-29T11:52:08.040708+00:00",
+  "generated_at_utc": "2026-11-30T13:30:37.527456+00:00",
   "start_month": "2020-01",
   "end_month": "2026-11",
   "timeframes": {
@@ -903,7 +903,7 @@
   "storage": {
     "format": "little-endian float64 row-major + gzip",
     "base": "data/v10",
-    "browser_cache_revision": "20261129T115208Z"
+    "browser_cache_revision": "20261130T133037Z"
   },
   "quality": {
     "incomplete_months": [
