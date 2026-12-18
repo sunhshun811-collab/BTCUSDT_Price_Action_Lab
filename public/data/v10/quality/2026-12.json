@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
   "kline_1m": {
-    "expected": 23623,
-    "rows": 23040,
-    "coverage": 0.9753206620666299,
-    "missing": 583
+    "expected": 25049,
+    "rows": 24480,
+    "coverage": 0.977284522336221,
+    "missing": 569
   },
-  "context_5m_rows": 4608,
+  "context_5m_rows": 4896,
   "source_coverage": {
     "kline_taker": 1.0,
     "funding": 0.0,
