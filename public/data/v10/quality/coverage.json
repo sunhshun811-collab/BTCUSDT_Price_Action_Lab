@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T10:11:10.746709+00:00",
+  "generated_at_utc": "2026-12-28T11:20:14.327124+00:00",
   "months": {
     "2020-01": {
       "month": "2020-01",
@@ -2162,12 +2162,12 @@
     "2026-12": {
       "month": "2026-12",
       "kline_1m": {
-        "expected": 38051,
-        "rows": 37440,
-        "coverage": 0.983942603348138,
-        "missing": 611
+        "expected": 39560,
+        "rows": 38880,
+        "coverage": 0.9828109201213346,
+        "missing": 680
       },
-      "context_5m_rows": 7488,
+      "context_5m_rows": 7776,
       "source_coverage": {
         "kline_taker": 1.0,
         "funding": 0.0,
