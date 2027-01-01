@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T10:46:03.790040+00:00",
+  "generated_at_utc": "2027-01-01T10:58:22.289354+00:00",
   "months": {
     "2020-01": {
       "month": "2020-01",
@@ -2162,15 +2162,15 @@
     "2026-12": {
       "month": "2026-12",
       "kline_1m": {
-        "expected": 43846,
-        "rows": 43200,
-        "coverage": 0.9852666149705789,
-        "missing": 646
+        "expected": 44640,
+        "rows": 44640,
+        "coverage": 1.0,
+        "missing": 0
       },
-      "context_5m_rows": 8640,
+      "context_5m_rows": 8928,
       "source_coverage": {
         "kline_taker": 1.0,
-        "funding": 0.0,
+        "funding": 1.0,
         "mark": 1.0,
         "index": 1.0,
         "premium": 1.0,
@@ -2178,11 +2178,25 @@
       },
       "sources": {
         "klines": "daily",
-        "funding": "missing",
+        "funding": "monthly",
         "mark": "daily",
         "index": "daily",
         "premium": "daily",
         "metrics": "daily"
+      }
+    },
+    "2027-01": {
+      "month": "2027-01",
+      "error": "NO_KLINE_SOURCE_DATA",
+      "kline_1m": {
+        "expected": 658,
+        "rows": 0,
+        "coverage": 0.0,
+        "missing": 658
+      },
+      "source_coverage": {},
+      "sources": {
+        "klines": "missing"
       }
     }
   },
@@ -2270,6 +2284,7 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ]
 }
